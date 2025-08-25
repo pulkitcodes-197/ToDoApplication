@@ -2,3 +2,44 @@ html {
   height: 100%;
   width: 100%;
 }
+.container {
+  width: 350px;
+  margin: 0 auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  background-color: #f8f8f8;
+}
+h1 {
+  text-align: center;
+}
+input {
+  width: 300px;
+  padding: 10px;
+  /* margin-bottom: 10px; */
+}
+button {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+ul {
+  padding: 0;
+}
+li {
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+li button {
+  width: auto;
+  padding: 5px 10px;
+  background-color: #ffcdd2;
+  border: none;
+  cursor: pointer;
+}
+#deleteAll {
+  background-color: red;
+}

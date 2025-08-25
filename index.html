@@ -4,12 +4,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width">
-  <title>replit</title>
+  <title>todo list</title>
   <link href="style.css" rel="stylesheet" type="text/css" />
 </head>
 
 <body>
   Hello world
+  <div class="container">
+    <h1>Todo List</h1>
+    <input id="task" type="text" placeholder="Enter your task" />
+    <button onclick="addTask()">Add Task</button>
+    <button id="deleteAll" onclick="deleteAll()">Delete All</button>
+    <ul id="taskList"></ul>
+  </div>
   <script src="script.js"></script>
 </body>
 
